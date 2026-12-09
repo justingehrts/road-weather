@@ -2226,3 +2226,7 @@ obs_time_utc,air_temp_f,dewpoint_f,wind_avg_mph,wind_max_mph,wind_dir,road_temp_
 2026-12-09T04:10:03Z,31.6,29.7,0.6,0,South,34.2,,Snow Watch,Snow Watch
 2026-12-09T04:25:02Z,33.3,30.7,1.9,3.1,Southwest,36,,Snow Watch,Snow Watch
 2026-12-09T04:40:03Z,34.7,29.3,1.9,3.7,Southwest,35.6,,Snow Watch,Snow Watch
+2026-12-09T04:55:02Z,34,28.9,1.9,3.1,Southwest,34.9,,Snow Watch,Snow Watch
+2026-12-09T05:10:03Z,34,28.8,2.5,3.7,Southwest,34,,Snow Watch,Snow Watch
+2026-12-09T05:25:03Z,33.6,28.8,1.9,3.1,Southwest,34,,Snow Watch,Snow Watch
+2026-12-09T05:40:02Z,33.8,29.1,1.2,3.1,Southwest,33.6,,Snow Watch,Snow Watch
