@@ -3439,3 +3439,7 @@ obs_time_utc,air_temp_f,dewpoint_f,wind_avg_mph,wind_max_mph,wind_dir,road_temp_
 2026-12-22T17:30:02Z,54.3,39.7,3.7,8.1,South,53.1,,Dry,Dry
 2026-12-22T17:45:02Z,54.9,40.3,2.5,8.1,South,54.5,,Dry,Dry
 2026-12-22T18:00:02Z,55.8,41,1.9,8.7,South,54.9,,Dry,Dry
+2026-12-22T18:15:02Z,56.5,41,1.9,7.5,South,55.9,,Dry,Dry
+2026-12-22T18:30:02Z,56.3,41.4,2.5,7.5,South,56.3,,Dry,Dry
+2026-12-22T18:45:02Z,57.2,42.3,3.1,7.5,South,57,,Dry,Dry
+2026-12-22T19:00:02Z,57,42.3,3.1,8.1,Southeast,56.3,,Dry,Dry
