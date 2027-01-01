@@ -4879,3 +4879,7 @@ obs_time_utc,air_temp_f,dewpoint_f,wind_avg_mph,wind_max_mph,wind_dir,road_temp_
 2027-01-01T02:45:03Z,,,0,3.1,South,34.7,41.9,,Unknown
 2027-01-01T03:00:03Z,,,0,0,South,34.7,41.9,,Unknown
 2027-01-01T03:15:03Z,,,0,1.9,South,34.7,41.9,,Unknown
+2027-01-01T03:30:03Z,,,0,0,South,34.7,41.9,,Unknown
+2027-01-01T03:45:03Z,,,0,1.2,Southeast,34.7,41.9,,Unknown
+2027-01-01T04:00:03Z,,,0,0.6,Southeast,31.1,41.9,,Unknown
+2027-01-01T04:15:02Z,,,0,1.9,South,31.1,41.9,,Unknown
