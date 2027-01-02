@@ -4991,3 +4991,7 @@ obs_time_utc,air_temp_f,dewpoint_f,wind_avg_mph,wind_max_mph,wind_dir,road_temp_
 2027-01-02T07:15:02Z,32.4,28.6,2.5,5,North,36.5,,Dry,Dry
 2027-01-02T07:30:04Z,31.6,27.9,2.5,5.6,North,36.5,,Dry,Dry
 2027-01-02T07:45:03Z,31.1,27.7,2.5,3.7,North,34.7,,Dry,Dry
+2027-01-02T08:05:03Z,30.9,27.1,1.9,4.3,North,34.7,,Dry,Dry
+2027-01-02T08:15:04Z,30.9,27.1,2.5,4.3,North,34.7,,Dry,Dry
+2027-01-02T08:35:03Z,30.6,26.6,2.5,4.3,North,34.7,,Dry,Dry
+2027-01-02T08:45:03Z,30.4,26.4,1.2,4.3,North,34.7,,Dry,Dry
